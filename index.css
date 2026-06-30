@@ -1,0 +1,46 @@
+body{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: #c8d8c8;
+}
+
+.header{
+    padding-top: 7px;
+    background: #7060E0;
+    color: white;
+    width: 100%;
+    border: none;
+    height: 225px;
+}
+
+#input-el{
+    text-align: center;
+    display: block;
+    width: 90px;
+    height: 70px;
+    background: #7060E0;
+    border: 1px solid white;
+    border-radius: 6px;
+    margin: 10px auto;
+    font-size: 30px;
+    font-weight: bolder;
+    color: white;
+}
+#convert-btn{
+    font-weight: bold;
+    width: 90px;
+    height: 32px;
+    border: none;
+    border-radius: 5px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    cursor: pointer;
+}
+.result-section{
+    background: white;
+    width: 700px;
+    height: 100px;
+    margin: 30px auto;
+    padding: 10px 30px;
+    border-radius: 8px;
+}
